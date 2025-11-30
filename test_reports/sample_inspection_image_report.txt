@@ -1,0 +1,29 @@
+Image: sample_inspection_image.jpg
+
+Extracted Text:
+Serial Number: SN-2024-ABC-789
+Model: INSP-001
+
+Date: 2024-11-29
+
+Location: Building A, Floor 3.
+
+Detected Serial Numbers:
+- SN-2024-ABC-789
+
+Detected Labels:
+- Serial Number: SN-2024-ABC-789
+- Model: INSP-001
+- Date: 2024-11-29
+- Location: Building A, Floor 3.
+
+Defect Assessment:
+- Crack likelihood: 1.00
+- Corrosion likelihood: 1.00
+- Overall severity: Critical
+
+Notes:
+Critical defects detected. Crack likelihood: 1.00, Corrosion likelihood: 1.00. Immediate attention required.
+
+Summary:
+Item identified with serial number(s): SN-2024-ABC-789. Critical crack defects detected requiring immediate attention. Critical corrosion detected requiring immediate remediation. Recommend urgent inspection and repair.

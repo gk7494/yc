@@ -1,0 +1,31 @@
+Image: real_inspection_photo.jpg
+
+Extracted Text:
+SIN: SN-2024-PRO-789
+Model: EQ-2024-XL
+
+Date: 1 manta
+
+Location: Bldg A, Floors
+
+Inspector: J. Smith
+
+Detected Serial Numbers:
+- SN-2024-PRO-789
+
+Detected Labels:
+- Model: EQ-2024-XL
+- Date: 1 manta
+- Location: Bldg A, Floors
+- Inspector: J. Smith
+
+Defect Assessment:
+- Crack likelihood: 1.00
+- Corrosion likelihood: 1.00
+- Overall severity: Critical
+
+Notes:
+Critical defects detected. Crack likelihood: 1.00, Corrosion likelihood: 1.00. Immediate attention required.
+
+Summary:
+Item identified with serial number(s): SN-2024-PRO-789. Critical crack defects detected requiring immediate attention. Critical corrosion detected requiring immediate remediation. Recommend urgent inspection and repair.

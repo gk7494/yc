@@ -1,0 +1,38 @@
+============================================================
+INSPECTION REPORT
+============================================================
+
+Image: inspection_test_002.png
+
+------------------------------------------------------------
+OCR EXTRACTION RESULTS
+------------------------------------------------------------
+
+Serial Numbers: None detected
+
+Labels: None detected
+
+Raw OCR Text:
+  oe
+
+------------------------------------------------------------
+DEFECT DETECTION RESULTS
+------------------------------------------------------------
+
+Crack Likelihood: 1.000 (0.0 = none, 1.0 = high)
+Corrosion Likelihood: 1.000 (0.0 = none, 1.0 = high)
+
+Overall Severity: Critical
+
+Notes:
+  Significant defects detected. Immediate attention required. Cracks detected (likelihood: 1.00). Corrosion detected (likelihood: 1.00).
+
+------------------------------------------------------------
+SUMMARY
+------------------------------------------------------------
+
+  Defects detected: Critical.
+
+============================================================
+End of Report
+============================================================

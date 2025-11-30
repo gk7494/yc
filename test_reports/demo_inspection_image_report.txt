@@ -1,0 +1,43 @@
+Image: demo_inspection_image.jpg
+
+Extracted Text:
+OO DEFECTS DETECTED:
+Inspection Required
+
+Serial Number: SN-2024-XYZ-456
+Model: INSP-2024-PRO
+
+Date: 2024-11-29
+
+Location: Bullding 6, Floor 5, Room 502
+
+Component ID: CMP-789
+
+Inspector: John Doe |_|
+Status: Needs Repalr|
+PD
+
+Detected Serial Numbers:
+- SN-2024-XYZ-456
+
+Detected Labels:
+- OO DEFECTS DETECTED:
+- Inspection Required
+- Serial Number: SN-2024-XYZ-456
+- Model: INSP-2024-PRO
+- Date: 2024-11-29
+- Location: Bullding 6, Floor 5, Room 502
+- Component ID: CMP-789
+- Inspector: John Doe |_|
+- Status: Needs Repalr|
+
+Defect Assessment:
+- Crack likelihood: 1.00
+- Corrosion likelihood: 1.00
+- Overall severity: Critical
+
+Notes:
+Critical defects detected. Crack likelihood: 1.00, Corrosion likelihood: 1.00. Immediate attention required.
+
+Summary:
+Item identified with serial number(s): SN-2024-XYZ-456. Critical crack defects detected requiring immediate attention. Critical corrosion detected requiring immediate remediation. Recommend urgent inspection and repair.
